@@ -1,11 +1,11 @@
 {
-  "version": "2.2.7",
-  "build": 11,
-  "tag": "v2.2.7+11",
-  "published_at": "2026-12-08T16:51:07Z",
-  "notes": "Release v2.2.7+11",
+  "version": "2.2.8",
+  "build": 12,
+  "tag": "v2.2.8+12",
+  "published_at": "2026-12-08T20:32:26Z",
+  "notes": "Release v2.2.8+12",
   "assets": {
-    "windows_clean": "https://github.com/ahzam-shahnil/bytewave-releases/releases/download/v2.2.7+11/bytewave-school-manager-windows.zip",
-    "android_clean": "https://github.com/ahzam-shahnil/bytewave-releases/releases/download/v2.2.7+11/bytewave-school-manager.apk"
+    "windows_clean": "https://github.com/ahzam-shahnil/bytewave-releases/releases/download/v2.2.8+12/bytewave-school-manager-windows.zip",
+    "android_clean": "https://github.com/ahzam-shahnil/bytewave-releases/releases/download/v2.2.8+12/bytewave-school-manager.apk"
   }
 }
