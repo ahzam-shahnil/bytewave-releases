@@ -1,13 +1,13 @@
 {
-  "version": "2.3.3",
+  "version": "2.4.0",
   "build": 0,
-  "tag": "v2.3.3",
-  "published_at": "2026-12-29T19:48:13Z",
-  "notes": "Release v2.3.3",
+  "tag": "v2.4.0",
+  "published_at": "2027-01-01T21:47:37Z",
+  "notes": "Release v2.4.0",
   "assets": {
-    "windows_clean": "https://github.com/ahzam-shahnil/bytewave-releases/releases/download/v2.3.3/bytewave-school-manager-windows.zip",
-    "android_clean": "https://github.com/ahzam-shahnil/bytewave-releases/releases/download/v2.3.3/bytewave-school-manager.apk",
-    "android_parent": "https://github.com/ahzam-shahnil/bytewave-releases/releases/download/v2.3.3/bytewave-parent-portal.apk",
-    "android_teacher": "https://github.com/ahzam-shahnil/bytewave-releases/releases/download/v2.3.3/bytewave-teacher-portal.apk"
+    "windows_clean": "https://github.com/ahzam-shahnil/bytewave-releases/releases/download/v2.4.0/bytewave-school-manager-windows.zip",
+    "android_clean": "https://github.com/ahzam-shahnil/bytewave-releases/releases/download/v2.4.0/bytewave-school-manager.apk",
+    "android_parent": "https://github.com/ahzam-shahnil/bytewave-releases/releases/download/v2.4.0/bytewave-parent-portal.apk",
+    "android_teacher": "https://github.com/ahzam-shahnil/bytewave-releases/releases/download/v2.4.0/bytewave-teacher-portal.apk"
   }
 }
